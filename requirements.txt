@@ -1,0 +1,5 @@
+pandas>=2.0
+numpy>=1.24
+# Necessarios apenas para tests/validate_sql_duckdb.py (validacao do SQL sem BigQuery)
+duckdb>=1.0
+sqlglot>=25.0

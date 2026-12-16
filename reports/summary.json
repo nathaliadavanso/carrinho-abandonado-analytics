@@ -1,0 +1,351 @@
+{
+  "parametros": {
+    "ref_date": "2025-03-31",
+    "window_days": 45
+  },
+  "regras_dedup": [
+    {
+      "rule_name": "A - 1 por e-mail por mes (mais recente)",
+      "carts": 5032,
+      "conversions": 620,
+      "distinct_orders": 615,
+      "revenue": 293117.15
+    },
+    {
+      "rule_name": "B - 1 por e-mail na janela (mais antigo)",
+      "carts": 4759,
+      "conversions": 693,
+      "distinct_orders": 693,
+      "revenue": 327910.51
+    }
+  ],
+  "decomposicao": {
+    "1_vendas_contadas_mais_de_uma_vez_na_regra_A": 5,
+    "2_vendas_que_so_aparecem_na_regra_B": 78,
+    "3_destas_com_outro_carrinho_no_mesmo_mes_apos_a_compra": 78,
+    "4_vendas_que_so_aparecem_na_regra_A": 0
+  },
+  "overview": {
+    "carts": 4759,
+    "conversions": 693,
+    "conversion_rate": 0.1456188274847657,
+    "revenue": 327910.51,
+    "avg_ticket": 473.18,
+    "avg_days_to_convert": 4.98,
+    "median_days_to_convert": 1.0,
+    "share_assisted_sales": 0.23376623376623376
+  },
+  "por_perfil": [
+    {
+      "lead_profile": "cliente_ativo",
+      "carts": 661,
+      "conversions": 44,
+      "revenue": 21081.17,
+      "conversion_rate": 0.0665658094,
+      "avg_ticket": 479.1175
+    },
+    {
+      "lead_profile": "ex_cliente",
+      "carts": 1055,
+      "conversions": 224,
+      "revenue": 108435.15,
+      "conversion_rate": 0.2123222749,
+      "avg_ticket": 484.0854910714
+    },
+    {
+      "lead_profile": "novo_lead",
+      "carts": 3043,
+      "conversions": 425,
+      "revenue": 198394.19,
+      "conversion_rate": 0.1396648045,
+      "avg_ticket": 466.8098588235
+    }
+  ],
+  "por_abandono": [
+    {
+      "abandonment_type": "abandono_voluntario",
+      "carts": 3877,
+      "conversions": 532,
+      "revenue": 260530.53,
+      "recovery_rate": 0.1372194996,
+      "avg_ticket": 489.7190413534
+    },
+    {
+      "abandonment_type": "falha_de_pagamento",
+      "carts": 882,
+      "conversions": 161,
+      "revenue": 67379.98,
+      "recovery_rate": 0.1825396825,
+      "avg_ticket": 418.5091925466
+    }
+  ],
+  "por_codigo_de_falha": [
+    {
+      "payment_failure_code": "boleto_expired",
+      "carts": 31,
+      "conversions": 8,
+      "revenue": 2982.65,
+      "recovery_rate": 0.2580645161,
+      "avg_ticket": 372.83125
+    },
+    {
+      "payment_failure_code": "card_declined",
+      "carts": 131,
+      "conversions": 20,
+      "revenue": 9595.34,
+      "recovery_rate": 0.1526717557,
+      "avg_ticket": 479.767
+    },
+    {
+      "payment_failure_code": "fraud_suspect",
+      "carts": 107,
+      "conversions": 19,
+      "revenue": 7197.45,
+      "recovery_rate": 0.1775700935,
+      "avg_ticket": 378.8131578947
+    },
+    {
+      "payment_failure_code": "generic_error",
+      "carts": 129,
+      "conversions": 29,
+      "revenue": 12887.25,
+      "recovery_rate": 0.2248062016,
+      "avg_ticket": 444.3879310345
+    },
+    {
+      "payment_failure_code": "insufficient_funds",
+      "carts": 96,
+      "conversions": 8,
+      "revenue": 2504.1,
+      "recovery_rate": 0.0833333333,
+      "avg_ticket": 313.0125
+    },
+    {
+      "payment_failure_code": "invalid_card",
+      "carts": 122,
+      "conversions": 27,
+      "revenue": 11872.62,
+      "recovery_rate": 0.2213114754,
+      "avg_ticket": 439.7266666667
+    },
+    {
+      "payment_failure_code": "issuer_unavailable",
+      "carts": 101,
+      "conversions": 12,
+      "revenue": 4687.2,
+      "recovery_rate": 0.1188118812,
+      "avg_ticket": 390.6
+    },
+    {
+      "payment_failure_code": "pix_expired",
+      "carts": 165,
+      "conversions": 38,
+      "revenue": 15653.37,
+      "recovery_rate": 0.2303030303,
+      "avg_ticket": 411.9307894737
+    }
+  ],
+  "por_forma_de_pagamento": [
+    {
+      "payment_method": "boleto",
+      "carts": 667,
+      "conversions": 98,
+      "revenue": 49469.7,
+      "conversion_rate": 0.1469265367,
+      "avg_ticket": 504.7928571429
+    },
+    {
+      "payment_method": "credit_card",
+      "carts": 2566,
+      "conversions": 378,
+      "revenue": 181838.48,
+      "conversion_rate": 0.1473109899,
+      "avg_ticket": 481.0541798942
+    },
+    {
+      "payment_method": "pix",
+      "carts": 1422,
+      "conversions": 204,
+      "revenue": 92800.73,
+      "conversion_rate": 0.1434599156,
+      "avg_ticket": 454.9055392157
+    },
+    {
+      "payment_method": "unknown",
+      "carts": 104,
+      "conversions": 13,
+      "revenue": 3801.6,
+      "conversion_rate": 0.125,
+      "avg_ticket": 292.4307692308
+    }
+  ],
+  "por_origem_de_trafego": [
+    {
+      "traffic_source": "direct",
+      "carts": 605,
+      "conversions": 93,
+      "revenue": 44165.92,
+      "conversion_rate": 0.1537190083,
+      "avg_ticket": 474.9023655914
+    },
+    {
+      "traffic_source": "email",
+      "carts": 648,
+      "conversions": 106,
+      "revenue": 54371.08,
+      "conversion_rate": 0.1635802469,
+      "avg_ticket": 512.9347169811
+    },
+    {
+      "traffic_source": "organic_search",
+      "carts": 1230,
+      "conversions": 201,
+      "revenue": 88184.34,
+      "conversion_rate": 0.1634146341,
+      "avg_ticket": 438.7280597015
+    },
+    {
+      "traffic_source": "paid_search",
+      "carts": 913,
+      "conversions": 114,
+      "revenue": 54248.68,
+      "conversion_rate": 0.1248630887,
+      "avg_ticket": 475.8656140351
+    },
+    {
+      "traffic_source": "paid_social",
+      "carts": 844,
+      "conversions": 99,
+      "revenue": 46118.41,
+      "conversion_rate": 0.1172985782,
+      "avg_ticket": 465.8425252525
+    },
+    {
+      "traffic_source": "referral",
+      "carts": 281,
+      "conversions": 44,
+      "revenue": 21443.9,
+      "conversion_rate": 0.1565836299,
+      "avg_ticket": 487.3613636364
+    },
+    {
+      "traffic_source": "unknown",
+      "carts": 238,
+      "conversions": 36,
+      "revenue": 19378.18,
+      "conversion_rate": 0.1512605042,
+      "avg_ticket": 538.2827777778
+    }
+  ],
+  "por_mes_do_carrinho": [
+    {
+      "cart_month": "2025-02",
+      "carts": 1713,
+      "conversions": 286,
+      "revenue": 138691.48,
+      "conversion_rate": 0.1669585522,
+      "avg_ticket": 484.9352447552
+    },
+    {
+      "cart_month": "2025-03",
+      "carts": 3046,
+      "conversions": 407,
+      "revenue": 189219.03,
+      "conversion_rate": 0.1336178595,
+      "avg_ticket": 464.9116216216
+    }
+  ],
+  "por_cupom": [
+    {
+      "conversion_channel": "assistida",
+      "coupon_category": "Assistida: assinatura mensal",
+      "conversions": 85,
+      "revenue": 7565.0,
+      "avg_ticket": 89.0
+    },
+    {
+      "conversion_channel": "assistida",
+      "coupon_category": "Assistida: cadastro manual",
+      "conversions": 28,
+      "revenue": 14166.55,
+      "avg_ticket": 505.9482142857
+    },
+    {
+      "conversion_channel": "assistida",
+      "coupon_category": "Assistida: desconto negociado",
+      "conversions": 49,
+      "revenue": 20641.69,
+      "avg_ticket": 421.2589795918
+    },
+    {
+      "conversion_channel": "organica",
+      "coupon_category": "Convênio corporativo",
+      "conversions": 12,
+      "revenue": 3958.49,
+      "avg_ticket": 329.8741666667
+    },
+    {
+      "conversion_channel": "organica",
+      "coupon_category": "Cupom de campanha",
+      "conversions": 185,
+      "revenue": 94734.78,
+      "avg_ticket": 512.0798918919
+    },
+    {
+      "conversion_channel": "organica",
+      "coupon_category": "Renovação manual",
+      "conversions": 7,
+      "revenue": 3640.0,
+      "avg_ticket": 520.0
+    },
+    {
+      "conversion_channel": "organica",
+      "coupon_category": "Sem cupom",
+      "conversions": 327,
+      "revenue": 183204.0,
+      "avg_ticket": 560.2568807339
+    }
+  ],
+  "tempo_ate_converter": [
+    {
+      "days_bucket": "0-1 dia",
+      "conversions": 358,
+      "revenue": 167886.21
+    },
+    {
+      "days_bucket": "15-30 dias",
+      "conversions": 67,
+      "revenue": 35328.6
+    },
+    {
+      "days_bucket": "2-7 dias",
+      "conversions": 199,
+      "revenue": 90186.97
+    },
+    {
+      "days_bucket": "31+ dias",
+      "conversions": 10,
+      "revenue": 5727.75
+    },
+    {
+      "days_bucket": "8-14 dias",
+      "conversions": 59,
+      "revenue": 28780.98
+    }
+  ],
+  "qualidade_de_dados": {
+    "carrinhos: linhas brutas": 16447,
+    "carrinhos: linhas duplicadas removidas": 147,
+    "carrinhos: e-mail nulo": 73,
+    "carrinhos: e-mail com maiuscula ou espaco (normalizado)": 569,
+    "carrinhos: e-mail interno ou de teste": 161,
+    "carrinhos: telefone nulo ou invalido": 1609,
+    "carrinhos: forma de pagamento escrita fora do padrao (normalizada)": 2772,
+    "carrinhos: forma de pagamento nula": 325,
+    "pedidos: linhas duplicadas removidas": 98,
+    "pedidos: e-mail nulo recuperado pelo cadastro do cliente": 69,
+    "pedidos: valor ate 20, incluindo acessos gratuitos (fora da analise)": 1130,
+    "pedidos: nao pagos ou reembolsados (fora da analise)": 811,
+    "pedidos: plano mensal sem vinculo de assinatura (cai em \"Sem cupom\")": 90
+  }
+}
